@@ -1,0 +1,434 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=varela+Round&display=swap');   */
+body {
+    background-color: antiquewhite;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    font-family: 'Ubuntu',sans-serif;
+   /* color: #fff; */
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: black;
+    color: #fff;
+}
+
+nav ul li {
+    padding: 0 12px;
+}
+
+nav ul p{
+    margin-left: 72rem;
+
+}
+.brandp img{
+    width: 42px;
+    padding: 0 8px;
+    border-radius: 50%;
+    cursor: pointer;
+
+
+}
+
+.brand img{
+    width: 44px;
+    padding: 0 8px;
+
+}
+
+.main{
+    display: flex;
+}
+
+/*   left part up */
+
+.left-part{
+    height: 28rem;
+    margin-top: 23px;
+    margin-left: 1rem;
+    border-radius: 12px;
+    background-color: rgb(33, 32, 32);
+    color: white;
+    width: 25rem;
+    
+}
+
+
+
+.main .left-part h2{
+    font-size: 18px;
+    color: white;
+    margin: 5px 5px;
+}
+
+.main .left-part .edit{
+    margin-right: 1rem;
+    color: #45abff;
+    font-size: 15px;
+    float: right;
+    position: relative;
+    bottom: 23px;
+    cursor: pointer;
+    opacity: 0;
+
+}
+.main .left-part  .edit:hover {
+    opacity: 1;
+}
+
+.main .left-part .shorcuts{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-items: center;
+    transition: 0.2s;
+    margin-left: 1rem;
+    
+
+
+}
+.main .left-part .shorcuts:hover{
+    background: #e3e3e3;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+
+
+
+.main .left-part .shorcuts i{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    align-items: center;
+    justify-items: center;
+    object-position: center;
+    border-radius: 10px;
+  /*  margin: 8px 15px 4px 1rem; */
+    
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+}
+
+/*   up play list*/
+
+.left-part-u{
+    height: 20rem;
+    margin-top: 23px;
+    margin-left: 1rem;
+    border-radius: 12px;
+    background-color: rgb(33, 32, 32);
+    color: white;
+    width: 25rem;
+
+    
+}
+
+.main .left-part-u .edit{
+    margin-right: 1rem;
+    color: #45abff;
+    font-size: 15px;
+    float: right;
+    position: relative;
+    bottom: 23px;
+    cursor: pointer;
+    opacity: 0;
+
+}
+
+.main .left-part-u .edit:hover {
+    opacity: 1;
+}
+
+
+.main .left-part-u h2{
+    margin-left: 12px;
+}
+
+.main .left-part-u .equal{
+    margin:0.5rem auto;
+    
+}
+
+.main .left-part-u .equal .line{
+
+    display: flex;
+    height: 5rem;
+    margin: 4px auto;
+    margin-left: 10px;
+    margin-top: 12px;
+    gap: 0.4rem;
+    
+}
+
+
+#box{
+    width: 7rem;
+    cursor: pointer;
+    border-radius: 10px;
+  
+}
+
+#box:hover{
+    background: #e3e3e3;
+    cursor: pointer;
+
+}
+
+
+
+
+.container {
+    min-height: 72vh;
+    background-color: black;
+    color: white;
+    font-family: 'varela roiund',sans-serif;
+    display: flex;
+    margin: 23px auto;
+    width: 65%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url("content/headphone(black).jpg");
+
+ 
+    
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    height: 130px;
+    background-color: black;
+    bottom: 0;
+    color: #fff;
+    flex-direction: column;
+}
+
+.icons {
+    margin-top: 14px;
+    
+
+}
+
+.icons i {
+    cursor: pointer;
+
+}
+
+#myProgressBar {
+    width: 90vw;
+    cursor: pointer;
+    
+}
+
+
+.songItemcontainer {
+    margin-top: 74px;
+}
+
+.songItem {
+    height: 50px;
+    display: flex;
+    background-color: #fff;
+    color: rgb(0, 0, 0);
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+
+.songItem:hover {
+    background: #e3e3e3;
+    cursor: pointer;
+}
+
+.songItem img {
+    width: 43px;
+    margin: 0 23px;
+    border-radius: 34px;
+}
+
+
+.timestamp {
+    margin: 0 23px;
+}
+
+.timestamp i{
+    cursor: pointer;
+}
+
+.songInfo {
+    position: absolute;
+    display: flex;
+    left: 10vw;
+    font-family: 'varela roiund',sans-serif;
+}
+
+.songInfo img {
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+
+.song-right {
+    position: absolute;
+    display: flex;
+    font-family: 'varela roiund',sans-serif;
+    margin-left: 74rem;
+}
+
+#cen_right {
+    width: 300px;
+    height: 500px;
+    margin-top: 15px;
+    margin-left: 120px;
+    
+    
+    /* background-color: white; */
+    
+    
+}
+
+#play {
+    opacity: 1;
+
+}
+
+
+   /*      profile      */
+
+
+#right_pro img {
+    margin: 15px;
+    border-radius: 50%;
+    
+}
+
+.mid {
+    display: flex;
+
+}
+.name {
+    margin-top: 20px;
+    text-align: center;
+    
+}
+#right_pro .acc h4{
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 8px;
+
+}
+
+#right_pro .acc span{
+    margin-bottom: 10px;
+    color: rgb(37, 35, 35);
+}
+
+#right_pro .acc p{
+    margin-left: 15px;
+    
+}
+
+.name p span{
+    font-size: 1.5rem;
+    text-shadow: 1rem;
+}
+
+.right_pro hr {
+    
+    width: 96%;
+    height: 1px;
+    background: #cccccc;
+    border: 0;
+    margin-top: 8px;
+    margin-left: 5px;
+}
+
+#right_pro {
+    background-color: rgb(37, 35, 35);
+    border-radius: 8px;
+    opacity: 1;
+    appearance: none;
+    
+    
+}
+
+#pro_info {
+    margin-top: 0px;
+    width: 250px;
+    height: 400px;
+    background-color: darkslategrey;
+    opacity: 0;
+    justify-content: center;
+}
+
+#pro_img {
+    width: 70px;
+    border-radius: 50%;
+
+}
+
+#cen_right h2 {
+    text-align: center;
+
+}
+
+#bound {
+    width: 310px;
+    height: 310px;
+    background-color: black;
+    
+    border-radius: 50%;
+    margin-top: 90px;
+}
+
+#cen_box {
+    width: 300px;
+   /* margin-top: 90px; */
+    margin-top: 4.5px;
+    margin-left: 4.5px;
+    border-radius: 50%;
+    
+}
+
+#bound p {
+    opacity: 1;
+    text-align: center;
+    margin-top: 10px;
+}
+/*
+#gif {
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+} */
+
+#home , #about ,#home1,#about1{
+    cursor: pointer;
+
+}
+
+#ref {
+    height: 20px;
+}
+
